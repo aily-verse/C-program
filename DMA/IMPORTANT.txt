@@ -1,0 +1,4 @@
+if u want to run these codes then firstly ON terminal then type 
+gcc "file name" [tab]
+now for giving the user input 
+.\a.exe "input"
