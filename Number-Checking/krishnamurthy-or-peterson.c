@@ -1,4 +1,4 @@
-//Krishnamurthy no  145-> 1!+4!+5!
+//Krishnamurthy no or peterson number  145-> 1!+4!+5!
 #include<stdio.h>
 void main()
 {

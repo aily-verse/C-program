@@ -1,6 +1,5 @@
 //automatic storage class
 #include<stdio.h>
-#include<conio.h>
 void main()
 {
   auto int a=1;//global variable by default 1

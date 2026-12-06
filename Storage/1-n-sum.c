@@ -1,6 +1,5 @@
 //wap to print the sum of n natural no. 1- n =sum
 #include<stdio.h>
-#include<conio.h>
 extern int i;
 extern int s;
 void main()
