@@ -1,0 +1,13 @@
+String Handling 
+<string.h>
+1. strlen()
+2. strcpy()
+3. strcmp()
+4. strrev()
+5. strcmpi()
+6. strcat()
+7. strupr()
+8. strlwr()
+9. strstr()
+10. strchr()
+11. strdup()
